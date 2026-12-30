@@ -1,0 +1,4 @@
+.env
+*.log
+conf/conf.php
+.DS_Store
